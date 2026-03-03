@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Holi - Festival of Colors</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">🎨 Happy Holi 🎨</h1>
+            <p class="subtitle">Festival of Colors, Love, and Joy</p>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>Let's Celebrate the Colors of Life!</h2>
+                    <p>May this Holi bring endless moments of joy and laughter to your life</p>
+                </div>
+                <div class="color-splash">
+                    <div class="splash splash-1"></div>
+                    <div class="splash splash-2"></div>
+                    <div class="splash splash-3"></div>
+                    <div class="splash splash-4"></div>
+                    <div class="splash splash-5"></div>
+                </div>
+            </section>
+
+            <section class="music-section">
+                <h3>🎵 Balam Pichkari - The Perfect Holi Song 🎵</h3>
+                <div class="music-player">
+                    <audio id="holi-song" controls>
+                        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="song-info">
+                        <p class="song-title">Balam Pichkari</p>
+                        <p class="song-artist">From Yeh Jawaani Hai Deewani</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="messages-section">
+                <h3>🌈 Beautiful Holi Messages 🌈</h3>
+                <div class="messages-grid">
+                    <div class="message-card">
+                        <div class="message-icon">💜</div>
+                        <p class="message-text">May the colors of Holi spread the message of peace, happiness, and brotherhood in your life!</p>
+                    </div>
+                    <div class="message-card">
+                        <div class="message-icon">💚</div>
+                        <p class="message-text">Wishing you a Holi filled with sweet moments and colorful memories to cherish forever!</p>
+                    </div>
+                    <div class="message-card">
+                        <div class="message-icon">💛</div>
+                        <p class="message-text">Let's celebrate the victory of good over evil and spread love with every color!</p>
+                    </div>
+                    <div class="message-card">
+                        <div class="message-icon">❤️</div>
+                        <p class="message-text">May your life be as colorful as the festival of Holi, filled with joy and happiness!</p>
+                    </div>
+                    <div class="message-card">
+                        <div class="message-icon">💙</div>
+                        <p class="message-text">This Holi, may your worries wash away and your dreams paint the sky with vibrant colors!</p>
+                    </div>
+                    <div class="message-card">
+                        <div class="message-icon">🧡</div>
+                        <p class="message-text">Let's splash colors of happiness, love, and togetherness this Holi season!</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="wishes-section">
+                <h3>🎊 Send Your Holi Wishes 🎊</h3>
+                <div class="wish-form">
+                    <textarea id="wish-input" placeholder="Write your Holi wish here..." rows="4"></textarea>
+                    <button onclick="shareWish()" class="wish-button">Share Wish</button>
+                </div>
+                <div id="wish-display" class="wish-display"></div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Wishing you a very Happy and Colorful Holi! 🌈🎨</p>
+            <p>May your life be filled with the colors of joy and happiness! 🎉</p>
+        </footer>
+    </div>
+
+    <div class="floating-colors">
+        <div class="color-bubble color-1"></div>
+        <div class="color-bubble color-2"></div>
+        <div class="color-bubble color-3"></div>
+        <div class="color-bubble color-4"></div>
+        <div class="color-bubble color-5"></div>
+        <div class="color-bubble color-6"></div>
+        <div class="color-bubble color-7"></div>
+        <div class="color-bubble color-8"></div>
+        <div class="color-bubble color-9"></div>
+        <div class="color-bubble color-10"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
